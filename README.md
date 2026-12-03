@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Happy-Flag-Day-of-India-/  
 **Repository:** https://github.com/Chandrasen74/Happy-Flag-Day-of-India-
 
+![Demo GIF of Happy-Flag-Day-of-India-](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Happy-Flag-Day-of-India-](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Happy-Flag-Day-of-India-` is a HTML/CSS/JavaScript project.
